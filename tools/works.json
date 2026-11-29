@@ -45,7 +45,7 @@
   "slug": "duolingo-walk",
   "title": "多鄰Walk",
   "summary": "結合地圖移動與隨機外語事件的學習遊戲概念：走近地標觸發閱讀、填空或情境選擇題，完成事件累積分數。目前處於概念驗證階段。",
-  "progress": "概念驗證",
+  "progress": "開發中",
   "tags": [
    "Gemini Canvas",
    "Google Maps",
@@ -59,8 +59,10 @@
    "3f6c9f2a-f247-8001-ba29-dc858b4c8117"
   ],
   "md": "## 概念\n把外語學習放進街區散步：角色在地圖上移動，靠近地標時出現隨機的外語事件，完成事件可以獲得獎勵並累積分數。\n[圖:p688-9e17673e.png|Gemini Canvas 製作的模擬地圖原型：靠近地標會出現外語事件]\n[圖:p688-59525e3a.png|閱讀事件：英文短文與繁體中文對照，完成可得分]\n## 目前進度\n目前處於<strong>概念驗證與開發規劃階段，尚未開始正式開發</strong>。\n- <strong>概念原型</strong>：用 Gemini Canvas 做出模擬地圖版本，包含角色移動、隨機事件、閱讀、填空與情境選擇題，以及完成獎勵與累積分數。已閱讀原始碼，尚未實際測試驗收。\n- <strong>技術方向</strong>：先做手機網頁；用 Google Maps 顯示地圖，搭配自有地標資料與預先生成的 AI 題庫，減少即時查詢與出題成本。\n- <strong>開發規劃</strong>：涵蓋真實定位、地標綁定、事件刷新、AI 題庫、進度保存與戶外測試。\n## 尚待決定與尚未實作\n- 尚待決定：首發測試區域、候選地標、第一版平台、學習程度與預算。\n- 尚未實作：Google Maps 與 GPS 接入、地標資料庫、AI 出題串接、後端與正式部署。\n## 下一步\n先確定一個測試區域，篩選 8 到 12 個地標，再定案第一版規格。\n## 想一起做的夥伴\n這個規模我一個人可能做不完，有考慮把它做成團隊專題，也想聽聽其他人的想法。",
+  "start": "",
+  "end": "",
   "notion": "3f8c9f2a-f247-8176-81c2-e3f52ff67ab8",
-  "notion_edited": "2026-10-16T07:24:00.000Z"
+  "notion_edited": "2026-11-29T06:12:00.000Z"
  },
  {
   "slug": "video-clipstitch",
@@ -77,8 +79,10 @@
    "3fbc9f2a-f247-8073-b911-cf4543bd6611"
   ],
   "md": "## 為什麼做\n手邊有影片檔需要壓縮，又想把片段做成 GIF，所以用 Google AI Studio 做了這個小工具：從影片裡挑出想要的片段，輸出成 GIF 動畫或 MP4。\n## 功能\n- 從本機影片選取多段片段範圍\n- 可輸出 GIF 動畫，也能輸出 MP4\n- 純前端，在瀏覽器本機處理，影片不需要上傳到任何伺服器\n## 開發方式\n用 Google AI Studio 的 Build 模式開發，再透過 GitHub 同步發佈，並以 GitHub Pages 提供網頁版。程式碼公開，歡迎使用或修改。\n[圖:w-video-clipstitch-51b82941.png]\n[圖:w-video-clipstitch-1d557dd8.png]",
+  "start": "",
+  "end": "",
   "notion": "3fdc9f2a-f247-8182-bcb2-cf20232ed5c9",
-  "notion_edited": "2026-10-18T14:56:00.000Z"
+  "notion_edited": "2026-11-29T06:10:00.000Z"
  },
  {
   "slug": "low-vram-ai-gen",
@@ -94,7 +98,46 @@
   "start": "",
   "end": "",
   "notion": "3fdc9f2a-f247-80ad-bbfc-d5e7c0b36ac4",
-  "notion_edited": "2026-11-24T07:21:00.000Z"
+  "notion_edited": "2026-11-29T06:10:00.000Z"
+ },
+ {
+  "slug": "lumi-assistant",
+  "title": "小助理 Lumi",
+  "summary": "手機上的 AI 小助理雛形：可接收文字、圖片與影片並以文字回應，雲端伺服器與 AI 模型已串接，互動方式與美術仍在調整。",
+  "progress": "已結案",
+  "tags": [
+   "AI 內容生成",
+   "雲端部署"
+  ],
+  "order": 5,
+  "live": "",
+  "github": "",
+  "related": [
+   "3fdc9f2a-f247-8002-a990-c503969a7c00"
+  ],
+  "md": "## 為什麼做\n想在自己的手機上有一個 AI 小助理，剛好看到不錯的雲端伺服器與 AI 模型供應方案，就開了這個專案。\n## 目前進度\n- 已完成：雲端伺服器與 AI 模型串接；她可以接收文字、圖片、影片，並用文字回應\n- 待做：調整 AI 的互動方向、美術優化\n## 之後的方向\n可能與其他專案結合，也可能單純作為個人使用。\n[圖:w-lumi-assistant-190ff6e5.png|雛形畫面（由 AI 繪製）]",
+  "start": "",
+  "end": "",
+  "notion": "3fdc9f2a-f247-816e-b32f-c104cc415153",
+  "notion_edited": "2026-11-29T06:11:00.000Z"
+ },
+ {
+  "slug": "mobile-input-magnify",
+  "title": "手機輸入法優化方案",
+  "summary": "針對手機輸入常按錯相鄰鍵的問題，設計「長壓放大、鬆手輸出」的輸入方式；操作方式已確認可行，目前擱置中。",
+  "progress": "開發中",
+  "tags": [],
+  "order": 6,
+  "live": "",
+  "github": "",
+  "related": [
+   "3fdc9f2a-f247-8079-963e-ec955e711c80"
+  ],
+  "md": "## 痛點\n用手機拼音輸入時，手指容易按到相鄰的鍵，選字後常常要重打。\n## 設計想法\n- 長壓放大，鬆手就輸出：針對目標鍵周圍一格放大\n- 放大後的按鈕不容易按錯；原本會按錯的人可能因為放大而被修正，也可以長壓後移動手指微調\n- 做成可開關的功能，不影響正常使用\n## 取捨\n放大會遮住原本的字，長壓後鬆手輸出也會比點按稍慢；但對手指較粗、容易按錯的人可能有幫助。\n## 目前進度\n操作方式已確認可行。因為手機是 iPhone、沒有 Mac，先做到一半就擱置，等有安卓手機再繼續。也歡迎有興趣的人接手。\n[圖:w-mobile-input-magnify-8b6367a7.jpg]",
+  "start": "",
+  "end": "",
+  "notion": "3fdc9f2a-f247-8165-a49e-cd811f467a17",
+  "notion_edited": "2026-11-29T06:12:00.000Z"
  },
  {
   "slug": "lingualink",
@@ -110,7 +153,7 @@
   "start": "",
   "end": "",
   "notion": "422c9f2a-f247-8015-bac5-f37f9a409f7c",
-  "notion_edited": "2026-11-24T07:21:00.000Z"
+  "notion_edited": "2026-11-29T06:10:00.000Z"
  },
  {
   "slug": "ar-business-card",
@@ -126,7 +169,7 @@
   "start": "",
   "end": "",
   "notion": "422c9f2a-f247-804f-aae1-d17d416c6ae6",
-  "notion_edited": "2026-11-24T07:21:00.000Z"
+  "notion_edited": "2026-11-29T06:10:00.000Z"
  },
  {
   "slug": "team-trailer",
@@ -142,6 +185,38 @@
   "start": "",
   "end": "",
   "notion": "422c9f2a-f247-8027-a635-cbe97e3e5382",
-  "notion_edited": "2026-11-24T07:21:00.000Z"
+  "notion_edited": "2026-11-29T06:10:00.000Z"
+ },
+ {
+  "slug": "ai-game-production-kit",
+  "title": "遊戲製作流程工具",
+  "summary": "希望能用AI快速協助遊戲開發的規劃與文件開立工作，僅作到原型MVP，非正式產品的實作與上線。",
+  "progress": "開發中",
+  "tags": [],
+  "order": 9,
+  "live": "https://gamekit.jpkingdom.blog/",
+  "github": "",
+  "related": [],
+  "md": "<strong>AI 遊戲製作流程工具</strong>\n這是為 1–10 人小型遊戲團隊設計的製作流程工具，以第一性原理拆解從點子到上線的每個關鍵問題。AI 負責整理資料、提出建議並產出文件，關卡決策由團隊自己做。\n<strong>目前進度</strong>\n- <strong>v1 已上線</strong>：3 個階段、17 個步驟，涵蓋市場調查、樂趣驗證與上線前測試，可產出市場分析、企劃提案、QA 計畫等 8 份文件。網址：gamekit.jpkingdom.blog\n- <strong>v2 規格已定稿</strong>：流程擴充為 6 個階段、38 個節點，補上製作規劃、里程碑審查、上線對接與數據驗證，文件增加到 12 份。操作方式從自己填表單，改成由 AI 助理逐步提問引導，並加入 Live2D 角色。\n- <strong>開發中</strong>：v2 依五批計畫實作，依序是資料結構、專注模式介面、AI 助理、文件產生、Live2D 角色。\n<strong>技術</strong>：React、TypeScript、Hono、Cloudflare Workers、Gemini API\n<strong>開發方式</strong>：用 Google AI Studio 做原型，在本機和 Codex 協作開發，GitHub 用來審查程式碼，最後部署到 Cloudflare。",
+  "start": "",
+  "end": "",
+  "notion": "427c9f2a-f247-8033-9527-ec72f2beaa93",
+  "notion_edited": "2026-11-29T06:35:00.000Z"
+ },
+ {
+  "slug": "panorama-profile-room",
+  "title": "全景個人介紹房間",
+  "summary": "一個互動式的2D全景房間，可以快速簡單的介紹我自己，預計提供AI輔助問答功能。",
+  "progress": "開發中",
+  "tags": [],
+  "order": 10,
+  "live": "https://jpking7055.github.io/panorama-profile-room/",
+  "github": "https://github.com/JPKing7055/panorama-profile-room.git",
+  "related": [],
+  "md": "把履歷變成一個可以「走進去」的房間：轉動視角環顧四周，點擊房間裡的物件認識我，書桌後的角色會用我的聲音回答問題。\n<strong>目前進度</strong>\n- <strong>兩個房間已完成</strong>：「書房」介紹工作經歷、專業能力、進行中的專案與聯絡方式；「興趣房」介紹遊戲、Hololive、健身、手沖咖啡、手作食物、陽台盆栽、騎腳踏車探索與葡萄酒。\n- <strong>開門換房間</strong>：點擊門會推近鏡頭、淡出淡入，走進另一個房間。\n- <strong>角色問答</strong>：角色坐在書桌後，用以自己錄音訓練的語音模型回答常見問題，嘴型和字幕同步。\n- <strong>房間美術</strong>：用 Gemini 生成，並統一成和角色一致的低多邊形插畫風格。\n- <strong>技術</strong>：自行撰寫 WebGL 全景檢視器，不依賴外部函式庫，手機和電腦都能瀏覽，部署在 GitHub Pages。\n<strong>下一步</strong>\n- 補上興趣房各區的實際內容與照片。\n- 點擊物件時，角色會用語音說一句引導。\n- 資訊面板加入圖片、短影片與專屬音效。",
+  "start": "",
+  "end": "",
+  "notion": "427c9f2a-f247-80e8-8899-f0d7a4cbe018",
+  "notion_edited": "2026-11-29T06:35:00.000Z"
  }
 ]

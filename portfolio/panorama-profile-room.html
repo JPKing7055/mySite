@@ -55,8 +55,11 @@ body { font-family: 'Inter', 'Noto Sans TC', sans-serif; overflow-x: hidden; }
 <div class="flex gap-4 text-sm mb-8"><a href="https://github.com/JPKing7055/panorama-profile-room.git" target="_blank" rel="noopener noreferrer" class="text-sky-600 dark:text-sky-400 hover:underline"><i class="fab fa-github mr-1"></i>GitHub</a><a href="https://jpking7055.github.io/panorama-profile-room/" target="_blank" rel="noopener noreferrer" class="text-sky-600 dark:text-sky-400 hover:underline"><i class="fas fa-arrow-up-right-from-square mr-1"></i>成品</a></div>
 <div class="post-body text-slate-700 dark:text-slate-300">
 <p>把履歷變成一個可以「走進去」的房間：轉動視角環顧四周，點擊房間裡的物件認識我，書桌後的角色會用我的聲音回答問題。</p>
+<figure><img src="img/w-panorama-profile-room-9236b9f2.png" alt="" loading="lazy"></figure>
 <p><strong>目前進度</strong></p>
 <ul><li><strong>兩個房間已完成</strong>：「書房」介紹工作經歷、專業能力、進行中的專案與聯絡方式；「興趣房」介紹遊戲、Hololive、健身、手沖咖啡、手作食物、陽台盆栽、騎腳踏車探索與葡萄酒。</li><li><strong>開門換房間</strong>：點擊門會推近鏡頭、淡出淡入，走進另一個房間。</li><li><strong>角色問答</strong>：角色坐在書桌後，用以自己錄音訓練的語音模型回答常見問題，嘴型和字幕同步。</li><li><strong>房間美術</strong>：用 Gemini 生成，並統一成和角色一致的低多邊形插畫風格。</li><li><strong>技術</strong>：自行撰寫 WebGL 全景檢視器，不依賴外部函式庫，手機和電腦都能瀏覽，部署在 GitHub Pages。</li></ul>
+<p><strong>開發過程</strong></p>
+<ol><li><strong>互動骨架</strong>：先用程式產生的暫代全景圖，把旋轉視角、物件熱點、資訊面板和角色問答做起來，確認互動可行。</li><li><strong>換上 AI 美術</strong>：用 Gemini 生成房間圖。第一版是手繪風，和角色的低多邊形風格不搭，於是改用統一的風格描述重新生成。</li><li><strong>依內容規劃擺設</strong>：把要介紹的主題分成「工作」和「生活」兩類，拆成書房與興趣房，每個主題對應一個實際的擺設，例如書架對應工作經歷、咖啡吧台對應手沖咖啡。</li><li><strong>解決角色只有半身的問題</strong>：角色圖本來就是雙手放桌上的姿勢，所以把書桌放在房間中間，讓角色坐在桌後，桌面自然擋住下半身。</li><li><strong>半景檢視模式</strong>：AI 生成的圖其實是廣角圖，不是標準的 360 度全景，硬套會變形。於是新增半景模式：可轉動的範圍約一百多度，但比例正確、畫面乾淨。</li></ol>
 <p><strong>下一步</strong></p>
 <ul><li>補上興趣房各區的實際內容與照片。</li><li>點擊物件時，角色會用語音說一句引導。</li><li>資訊面板加入圖片、短影片與專屬音效。</li></ul>
 </div>

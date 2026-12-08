@@ -56,9 +56,10 @@ body { font-family: 'Inter', 'Noto Sans TC', sans-serif; overflow-x: hidden; }
 <div class="post-body text-slate-700 dark:text-slate-300">
 <p><strong>AI 遊戲製作流程工具</strong></p>
 <p>這是為 1–10 人小型遊戲團隊設計的製作流程工具，以第一性原理拆解從點子到上線的每個關鍵問題。AI 負責整理資料、提出建議並產出文件，關卡決策由團隊自己做。</p>
+<figure><img src="img/w-ai-game-production-kit-f30491ef.png" alt="" loading="lazy"></figure>
 <p><strong>目前進度</strong></p>
-<ul><li><strong>v1 已上線</strong>：3 個階段、17 個步驟，涵蓋市場調查、樂趣驗證與上線前測試，可產出市場分析、企劃提案、QA 計畫等 8 份文件。網址：gamekit.jpkingdom.blog</li><li><strong>v2 規格已定稿</strong>：流程擴充為 6 個階段、38 個節點，補上製作規劃、里程碑審查、上線對接與數據驗證，文件增加到 12 份。操作方式從自己填表單，改成由 AI 助理逐步提問引導，並加入 Live2D 角色。</li><li><strong>開發中</strong>：v2 依五批計畫實作，依序是資料結構、專注模式介面、AI 助理、文件產生、Live2D 角色。</li></ul>
-<p><strong>技術</strong>：React、TypeScript、Hono、Cloudflare Workers、Gemini API</p>
+<ul><li><strong>v1 已上線</strong>：3 個階段、17 個步驟，涵蓋市場調查、樂趣驗證與上線前測試，可產出市場分析、企劃提案、QA 計畫等 8 份文件。網址：gamekit.jpkingdom.blog</li><li><strong>v2 驗證版測試中</strong>：6 個階段、38 個節點、12 份文件已全部實作。目前在本機用一個虛構的測試專案（類《Bonanza Bros.》的雙人潛入合作遊戲）從頭實際跑一輪，邊測邊修，第一階段市場調查已完整測過。</li><li><strong>v2 主要功能</strong>：</li><li>AI 助理一次一問引導填寫；答不出來的題目以通用做法補上，並標示為待驗證假設</li><li>顧問團：每一步產出後，從市場、玩家、風險等專業角度逐題質詢，含糊的回答會被追問一次，使用者也可以用證據反駁</li><li>結果區直接標出有疑義的地方，回答完自動整合進結果</li><li>來源庫：參考文件上傳一次、全專案共用，AI 判斷和哪些步驟有關；有新資料時，提示可能受影響的步驟</li><li>關卡返工：決定縮小範圍或重做時，自動標出受影響的步驟，並引導逐步重查</li><li>Live2D 助理角色，以及適合筆電小螢幕的精簡版面</li><li><strong>接下來</strong>：補完真實 AI 的驗收測試、繼續測第二、三階段；通過後標記 v2.0 並部署，再邀請業界同事試用。之後規劃讓專案能匯出成提示詞，交給使用者自己的雲端 AI 先查資料、填初稿，並讓原型規格直接成為 AI 開發原型的指令。</li></ul>
+<p><strong>技術</strong>：React、TypeScript、Hono、Cloudflare Workers、Gemini API、Live2D Cubism</p>
 <p><strong>開發方式</strong>：用 Google AI Studio 做原型，在本機和 Codex 協作開發，GitHub 用來審查程式碼，最後部署到 Cloudflare。</p>
 </div>
 </article>

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """從 Notion 同步網站內容：
 1. 「部落格文章」資料庫 → tools/posts.json，文章裡的圖片存進 blog/img/。
-2. 「作品」資料庫 → tools/works.json（成員作品頁），作品頁裡的圖片存進 portfolio/img/。
+2. 「作品」資料庫 → tools/works.json（個人作品頁），作品頁裡的圖片存進 portfolio/img/。
 
 部落格文章的規則（完整說明見 tools/README.md）：
 - 狀態＝「待發布」且還不在 posts.json 的頁面 → 新增。

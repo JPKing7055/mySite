@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""產生「成員作品」：portfolio/index.html 的作品卡片，以及每個作品的案例頁 portfolio/{slug}.html。
+"""產生「個人作品」：portfolio/index.html 的作品卡片，以及每個作品的案例頁 portfolio/{slug}.html。
 
 用法：  pip install markdown-it-py   &&   python3 tools/build_works.py
 輸入：  tools/works.json（由 tools/sync_notion.py 從 Notion「作品」資料庫產生）、tools/posts.json（相關文章）
@@ -145,7 +145,7 @@ def build_case(w):
                     f'<p class="text-sm text-slate-500 dark:text-slate-400 mb-3">更完整的開發筆記放在個人空間。</p>'
                     f'<ul class="space-y-2">{items}</ul></section>')
     body = f"""<main class="max-w-3xl mx-auto px-6 pt-28">
-<a href="index.html" class="text-sm text-slate-500 dark:text-slate-400 hover:text-sky-500"><i class="fas fa-arrow-left mr-1"></i>返回成員作品</a>
+<a href="index.html" class="text-sm text-slate-500 dark:text-slate-400 hover:text-sky-500"><i class="fas fa-arrow-left mr-1"></i>返回個人作品</a>
 <article class="mt-6">
 <div class="flex flex-wrap items-center gap-2 mb-4">{"".join(meta)}</div>
 <h1 class="text-2xl md:text-4xl font-bold text-slate-900 dark:text-white leading-snug mb-4">{esc(w['title'])}</h1>
@@ -159,7 +159,7 @@ def build_case(w):
 </main>
 """
     html = B.page(f"{w['title']} | JP 的作品", w["summary"], "../", body)
-    # 導覽列：高亮「成員作品」，不是「成員個人空間」
+    # 導覽列：高亮「個人作品」，不是「個人空間」
     html = html.replace(f'href="../portfolio/index.html" class="{INACTIVE}"', f'href="../portfolio/index.html" class="{ACTIVE}"', 1)
     html = html.replace(f'href="../blog/index.html" class="{ACTIVE}"', f'href="../blog/index.html" class="{INACTIVE}"', 1)
     (OUT / f"{w['slug']}.html").write_text(MARK + "\n" + html, encoding="utf8")
